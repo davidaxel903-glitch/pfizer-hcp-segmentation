@@ -133,3 +133,5 @@ This project follows the **CRISP-DM** framework across 5 sprints:
 **David Axel Rodríguez Botello** · José Pablo Bautista Tapia · Max Asiel Martínez De la Huerta · Ethan Ordaz Guzmán · Héctor Sánchez García
 
 Tecnológico de Monterrey CDMX · MA3001B · 2026
+
+*Project advisor: Brenda Corina Cerezo Silva — Pfizer Product Owner*
