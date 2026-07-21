@@ -99,13 +99,11 @@ DATA_PATH = "/content/drive/MyDrive/Pfizer/doctors_processed.csv"
 
 ---
 
-## How to Run
+## Reproducibility
 
-1. Upload the notebooks to [Google Colab](https://colab.research.google.com/)
-2. Place `doctors_processed.csv` in `MyDrive/Pfizer/` in your Google Drive
-3. Run each notebook from top to bottom
+The dataset used in this project was provided by Pfizer under a confidentiality agreement and **cannot be shared publicly**. As a result, the notebooks cannot be re-run without access to the original data.
 
-> **Note:** `stage1_model_selection.ipynb` takes 8+ hours to run due to the RandomizedSearchCV across 9 models. All outputs are pre-saved and the notebook can be read without re-running.
+All notebooks include **pre-saved outputs** (classification reports, confusion matrices, ROC curves, SHAP plots) and can be read in full without executing any code. `stage1_model_selection.ipynb` in particular takes 8+ hours to run and is intended for review only.
 
 ---
 
