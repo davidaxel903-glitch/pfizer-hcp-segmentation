@@ -103,7 +103,7 @@ DATA_PATH = "/content/drive/MyDrive/Pfizer/doctors_processed.csv"
 
 The dataset used in this project was provided by Pfizer under a confidentiality agreement and **cannot be shared publicly**. As a result, the notebooks cannot be re-run without access to the original data.
 
-All notebooks include **pre-saved outputs** (classification reports, confusion matrices, ROC curves, SHAP plots) and can be read in full without executing any code. `stage1_model_selection.ipynb` in particular takes 8+ hours to run and is intended for review only.
+All notebooks include **pre-saved outputs** (classification reports, confusion matrices, ROC curves, SHAP plots) and can be read in full without executing any code.
 
 ---
 
